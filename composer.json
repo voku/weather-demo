@@ -23,7 +23,7 @@
         "relay/relay": "3.0.*",
         "twig/twig": "3.31.*",
         "voku/weather": "0.7.*",
-        "voku/httpful": "3.2.*"
+        "voku/httpful": "3.3.*"
     }
     ,
     "require-dev": {
