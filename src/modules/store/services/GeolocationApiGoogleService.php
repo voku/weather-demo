@@ -10,7 +10,7 @@ final class GeolocationApiGoogleService implements GeolocationApiServiceInterfac
 
     private ?string $apiKey = null;
 
-    public function __construct(string $apiKey = null)
+    public function __construct(?string $apiKey = null)
     {
         $this->apiKey = $apiKey;
     }
