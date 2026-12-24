@@ -39,7 +39,7 @@ This demo project is running with middleware concept (PSR-15: HTTP Server Reques
 
 you can just use the build in webserver from php:
 
-`php8.2 -S localhost:8080 -t public/`
+`php8.4 -S localhost:8080 -t public/`
 
 ##### 2.2 production
 
